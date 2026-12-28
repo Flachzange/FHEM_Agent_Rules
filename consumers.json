@@ -15,6 +15,11 @@
       "repository": "Flachzange/fhem-matter-fork",
       "branch": "main",
       "supplement": "AGENTS-MATTER.md"
+    },
+    {
+      "repository": "Flachzange/FHEM_Modul_Alarm",
+      "branch": "main",
+      "supplement": "AGENTS-Alarm.md"
     }
   ]
 }
